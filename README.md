@@ -29,6 +29,21 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
+## Deploying Safely
+
+Before pushing to GitHub:
+
+- Keep `.env.local` out of version control.
+- Use `.env.example` as the template for required variables.
+- Never commit `SUPABASE_SERVICE_ROLE_KEY`.
+- Commit only public client variables with the `NEXT_PUBLIC_` prefix.
+
+When deploying to Vercel:
+
+- Set `NEXT_PUBLIC_SUPABASE_URL`
+- Set `NEXT_PUBLIC_SUPABASE_ANON_KEY`
+- Set `SUPABASE_SERVICE_ROLE_KEY` only if your server-side code needs it
+
 ## Deploy on Vercel
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
